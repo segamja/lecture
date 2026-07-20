@@ -4,7 +4,12 @@
 
 ## 배포 URL
 
-GitHub Pages: https://segamja.github.io/lecture/
+- **Vercel (운영)**: https://lecture-portal-three.vercel.app/
+- **GitHub 저장소**: https://github.com/segamja/lecture
+
+### GitHub Pages 활성화 (선택)
+
+GitHub Pages를 사용하려면 [저장소 Settings → Pages](https://github.com/segamja/lecture/settings/pages)에서 **Source: GitHub Actions**를 선택한 뒤, Actions 워크플로우를 다시 실행하세요.
 
 ## 강의 추가 방법
 
